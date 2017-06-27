@@ -20,7 +20,9 @@
         // alert(cnfrm);
         }
     });
+
 2.Подтверждение с последующим уведомлением
+
 вариант 1
 if( $(this).jdDialogs('confirm',1,['Делаем 6?','Действие 6']) ) {
 	if( $(this).jdDialogs('confirm',2,['Делаем 6 снова?','Действие 6 снова']) ) {
@@ -29,6 +31,7 @@ if( $(this).jdDialogs('confirm',1,['Делаем 6?','Действие 6']) ) {
 			}
 		}
 }
+
 вариант 2	
 `$('#test').click(function() {`
 	`if(! $(this).jdDialogs('confirm',1,['Делаем 6?','Действие 6']) ) return;`
