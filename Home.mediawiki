@@ -34,11 +34,12 @@
         }
 
 вариант 2	
-`$('#test').click(function() {`
-	`if(! $(this).jdDialogs('confirm',1,['Делаем 6?','Действие 6']) ) return;`
-	`if(! $(this).jdDialogs('confirm',2,['Делаем 6 снова?','Действие 6 снова']) ) return;`
-	`if(! $(this).jdDialogs('alert',0,['Сделано!','Действие 6'],'answer1') ) return;`
-	`alert('Код выполнен');	`		
+    `$('#test').click(function() {`
+        `if(! $(this).jdDialogs('confirm',1,['Делаем 6?','Действие 6']) ) return;`
+        `if(! $(this).jdDialogs('confirm',2,['Делаем 6 снова?','Действие 6 снова']) ) return;`
+        `if(! $(this).jdDialogs('alert',0,['Сделано!','Действие 6'],'answer1') ) return;`
+        `alert('Код выполнен');	`
+    });
 	
 3.Три кнопки, два типа подтверждения
 switch($(this).jdDialogs('confirm2bttn',0,['Мы на перепутье','Действие шаг 3','Идти налево','Идти направо'])) {
