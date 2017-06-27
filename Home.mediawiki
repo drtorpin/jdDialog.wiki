@@ -42,16 +42,16 @@
     });
 	
 3.Три кнопки, два типа подтверждения
-switch($(this).jdDialogs('confirm2bttn',0,['Мы на перепутье','Действие шаг 3','Идти налево','Идти направо'])) {
-	case 0: return;
-	case 1:
-		alert('Идём налево');
-	break;
-	case 2:
-		alert('Идём направо');
-	break;
-	default:
-		// alert('OK!!!');
-	}
+    switch($(this).jdDialogs('confirm2bttn',0,['Мы на перепутье','Действие шаг 3','Идти налево','Идти направо'])) {
+        case 0: return;
+        case 1:
+            alert('Идём налево');
+        break;
+        case 2:
+            alert('Идём направо');
+        break;
+        default:
+            // alert('OK!!!');
+        }
 
 	
